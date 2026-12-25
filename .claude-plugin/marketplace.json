@@ -1,0 +1,15 @@
+{
+  "name": "learning-skills",
+  "description": "Five skills for learning any technology with Claude Code",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "learning-skills",
+      "source": "./",
+      "description": "Five skills for learning any technology: roadmap, explain, practice, cheatsheet, compare"
+    }
+  ]
+}

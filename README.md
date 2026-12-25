@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
+<p align="center">
+  <a href="#install">Install in one line</a>
+</p>
+
 ---
 
 ## The problem
@@ -37,17 +41,51 @@ Umbrella overview: [`CLAUDE.md`](CLAUDE.md). Worked examples: [`EXAMPLES.md`](EX
 
 ## Install
 
-### The whole bundle
+### One line, as a Claude Code plugin
 
-Copy every skill into your personal skills directory so Claude Code loads all five:
+Run this in your shell. It adds this repository as a plugin marketplace and installs the plugin with all five skills:
 
 ```bash
+claude plugin install learning-skills --marketplace HermeticOrmus/learning-skills
+```
+
+The skills load under the plugin's name: `/learning-skills:learning-roadmap`, `/learning-skills:learning-explain`, `/learning-skills:learning-practice`, `/learning-skills:learning-cheatsheet`, and `/learning-skills:learning-compare`.
+
+If your Claude Code does not know `--marketplace`, do it in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/learning-skills
+claude plugin install learning-skills@learning-skills
+```
+
+### One line, with the skills CLI
+
+The open [skills CLI](https://skills.sh/docs) reads the same `skills/` directory. See what it finds:
+
+```bash
+npx skills add HermeticOrmus/learning-skills --list
+```
+
+Install all five into your personal Claude Code skills directory:
+
+```bash
+npx skills add HermeticOrmus/learning-skills -g -a claude-code -y
+```
+
+### By hand: the whole bundle
+
+The fallback when you want no installer. Clone the repository, then copy every skill into your personal skills directory so Claude Code loads all five:
+
+```bash
+git clone https://github.com/HermeticOrmus/learning-skills.git
+cd learning-skills
+mkdir -p ~/.claude/skills
 cp -r skills/* ~/.claude/skills/
 ```
 
-### Individual skills
+### By hand: individual skills
 
-Copy only the ones you want:
+From the clone, copy only the ones you want:
 
 ```bash
 cp -r skills/learning-roadmap ~/.claude/skills/

@@ -1,0 +1,12 @@
+{
+  "name": "learning-skills",
+  "description": "Five skills for learning any technology: roadmap, explain, practice, cheatsheet, compare",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/learning-skills",
+  "repository": "https://github.com/HermeticOrmus/learning-skills",
+  "license": "MIT",
+  "keywords": ["learning", "roadmap", "practice", "cheatsheet", "skills"]
+}
